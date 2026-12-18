@@ -1,27 +1,26 @@
-## Hi there 👋, I am Siddhesh Shukla 
-### ✍️ I'm a computer science student at BITS Pilani.
+# Hi there 👋, I'm Siddhesh Shukla
 
-### 💼 Work Experience: <br>
+**Software Development Engineer @ Amazon | BITS Pilani '23**
 
-- <b>Software Developer Intern @Here Technologies</b> <br>
-Tech Stack - Java, Scala, Maven
+I'm a software engineer passionate about building scalable systems, solving complex engineering problems, and creating impactful products.
 
-- <b>Machine Learning Intern @ Primera Medical Technologies, Hyderabad</b> <br>
-Involved in creating a NLP model to process the written clinical notes and patient’s history to make an early prediction of Diagnostic Related Groups (DRGs) and estimate the hospital cost.
+### 💼 Experience
+- **Software Development Engineer @ Amazon**
+  - Building scalable backend services and cloud-based solutions.
+  - Working on distributed systems, service integrations, and large-scale applications.
+  - Experience with AWS, microservices, and full-stack development.
 
-- <b>Software Developer Intern @ PLATiFi, Bangalore</b> <br>
-Created a job portal for the organization where candidates can apply for vacant job positions. 
+### 🛠️ Tech Stack
+- **Languages:** Java, Python, TypeScript, C++, JavaScript, SQL
+- **Backend:** Spring, Node.js, REST APIs
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Cloud & Infrastructure:** AWS, DynamoDB, SQS, Lambda, RDS, CloudWatch
+- **Tools:** Git, Docker, Jest, JUnit
 
-### 🌱 Interests:
-- Software Development
-- Natural Language Processing
-- Reinforcement Learning
-- Deep Learning
-- Machine Learning
+### 🚀 What I'm Exploring
+- AI-powered applications and developer tools
+- Building products from ideas to production
 
-### 🔭 Current Projects:
-- UAV assisted Mobile Edge Computing (Reinforcement Learning)
-- Expense Tracker (Android Development)
-- Object Detection In Aerial Images (Computer Vision)
-
-#### 📫 Visit my website: [http://siddhesh-shukla.github.io/](http://siddhesh-shukla.github.io/)
+### 🌐 Connect
+- **GitHub:** [github.com/Siddhesh-Shukla](https://github.com/Siddhesh-Shukla)
+- **Website:** [siddhesh-shukla.github.io](https://siddhesh-shukla.github.io/)
